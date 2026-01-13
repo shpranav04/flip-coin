@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Flip Coin | Pranav</title>
+</head>
+
+<body>
+
+    <main class="app">
+        <header class="hero">
+            <span class="badge">Luck Lab</span>
+            <h1>Flip the Coin</h1>
+            <p>Tap flip to toss the coin. Reset clears the scoreboard.</p>
+        </header>
+
+        <section class="board">
+            <div class="stats">
+                <div class="stat">
+                    <span class="label">Heads</span>
+                    <span id="heads-count" class="value">0</span>
+                </div>
+                <div class="stat">
+                    <span class="label">Tails</span>
+                    <span id="tails-count" class="value">0</span>
+                </div>
+            </div>
+
+            <div class="coin-wrap">
+                <div class="coin" id="coin" aria-live="polite">
+                    <div class="heads">
+                        <img src="heads.svg" alt="Heads side">
+                    </div>
+                    <div class="tails">
+                        <img src="tails.svg" alt="Tails side">
+                    </div>
+                </div>
+            </div>
+
+            <div class="result" aria-live="polite">
+                <span class="result-label">Last toss</span>
+                <span id="last-result" class="result-value" data-state="idle">-</span>
+            </div>
+
+            <div class="buttons">
+                <button id="flip-button" type="button">
+                    Flip Coin
+                </button>
+                <button id="reset-button" type="button">
+                    Reset
+                </button>
+            </div>
+        </section>
+
+        <footer class="meta">
+            <span id="total-count">Total flips: 0</span>
+            <span class="tip">Tip: flips lock until the spin ends.</span>
+        </footer>
+    </main>
+
+
+    <script src="index.js"></script>
+</body>
+
+</html>
